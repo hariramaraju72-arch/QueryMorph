@@ -1,0 +1,8 @@
+{
+  "name": "QueryMorph",
+  "description": "AI-Powered SQL Workspace for generating, explaining, reviewing, and optimizing SQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
